@@ -2,12 +2,12 @@ return {
   {
     "tkolleh/review.nvim",
     dependencies = {
-      "esmuellert/codediff.nvim",
+      require("plugins.codediff"),
       "MunifTanjim/nui.nvim",
     },
-    cmd = { "Review" },
+    cmd = "Review",
     keys = {
-      { "<leader>r", "<cmd>Review<cr>", desc = "Review" },
+      { "<leader>r", "<cmd>Review<cr>", desc = "Review working tree" },
       { "<leader>R", "<cmd>Review commits<cr>", desc = "Review commits" },
     },
     opts = {},
