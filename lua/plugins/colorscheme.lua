@@ -6,10 +6,12 @@ return {
     },
   },
 
+  { "vague-theme/vague.nvim" },
+
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "tokyonight-night",
+      colorscheme = "vague",
     },
   },
 }
